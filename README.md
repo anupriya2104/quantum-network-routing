@@ -10,7 +10,7 @@ k-shortest-paths baseline with a PRP-based search, and measures both against an
 
 | Part | What it is |
 |---|---|
-| [`notebooks/`](notebooks/) | The simulation notebooks used during my **research internship at NIT Tiruchirappalli (May–June 2025)**, where I studied 6–7 papers on quantum network routing and ran and analysed these simulations. The notebooks were provided by my internship supervisor and are published with permission. They are unchanged apart from removing Colab account metadata. |
+| [`notebooks/`](notebooks/) | The simulation note used during my **research internship at NIT Tiruchirappalli (May–June 2025)**, where I studied 6–7 papers on quantum network routing and ran and analysed these simulations. The internship papers were provided by my internship supervisor and are published with permission. They are unchanged apart from removing Colab account metadata. |
 | `qroute/`, `experiments/`, `tests/` | My **follow-up work (December 2026)**: a clean reimplementation of the model and both algorithms, an exact solver, seeded experiments over 1,000 routing requests, sensitivity analyses and tests. |
 
 ## Model
